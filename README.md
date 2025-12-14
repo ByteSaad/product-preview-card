@@ -31,7 +31,7 @@ Users should be able to:
 
 ### 🔗 Links
 
-- **Live Site URL:** https://bytesaad.github.io/product-preview-card-component/
+- **Live Site URL:** https://product-preview-card-fm-gules.vercel.app/
 
 ---
 
